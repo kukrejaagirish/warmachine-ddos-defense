@@ -1,0 +1,37 @@
+{
+  "campaign_id": "OP-WARHAMMER-GLOBAL-ASSAULT",
+  "threat_actor": "APT-DarkStorm / Mirai Syndicate",
+  "target_service": "Fintech Tier-1 Clearing Gateway (ISO 20022)",
+  "traffic_streams": [
+    {
+      "client_ip": "198.51.100.42",
+      "streams_opened": 2500,
+      "rst_stream_received": 2480,
+      "duration_sec": 1.25,
+      "protocol": "HTTP/2",
+      "target_port": 443
+    },
+    {
+      "client_ip": "203.0.113.88",
+      "bytes_transferred": 140,
+      "duration_sec": 28.5,
+      "headers_complete": false,
+      "protocol": "HTTP/1.1",
+      "target_port": 80
+    },
+    {
+      "client_ip": "192.0.2.14",
+      "ja3": "b32309a26951912be7dba376398abc3b",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "target_port": 443
+    },
+    {
+      "client_ip": "198.51.100.99",
+      "streams_opened": 4200,
+      "rst_stream_received": 4180,
+      "duration_sec": 2.1,
+      "protocol": "HTTP/2",
+      "target_port": 443
+    }
+  ]
+}
